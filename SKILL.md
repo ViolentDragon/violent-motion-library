@@ -26,3 +26,7 @@ description: 夏夏动效库索引：39期372组UI动效（底部导航/下拉�
 - 本技能为纯文本索引：不含上游源码、不执行脚本、不存密钥、不联网请求。
 - 上游源码审计（2026-12-26 抽查第37期）：纯前端，无 fetch/XHR/eval/WebSocket/localStorage/cookie。整库未逐文件审计，下载使用前按需复查。
 - 上游 README 含微信引流（加微信领网站），属推广信息，不代为联系、不转发。
+
+## 更新本技能
+
+用户说「更新技能/定期更新」时：在本技能目录执行 `scripts/update.ps1`（Windows）或 `scripts/update.sh`（macOS/Linux），即 `git pull --ff-only` 拉取 GitHub 最新版，然后重新读取 `references/` 下的清单再回答；提醒用户重启 Codex 后新版完全生效。不要改动本地文件，不要强推。

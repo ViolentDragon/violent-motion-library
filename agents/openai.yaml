@@ -1,0 +1,4 @@
+interface:
+  display_name: "动效库索引"
+  short_description: "39期UI动效选型与复刻"
+  default_prompt: "Use $violent-motion-library to pick a UI motion effect for my interface."
