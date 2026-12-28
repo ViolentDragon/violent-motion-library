@@ -1,18 +1,18 @@
 ---
 name: violent-motion-library
-description: 夏夏动效库索引：37期352组UI动效（底部导航/下拉刷新/点赞/旋钮/滑块/按钮/开关/加载/进度条等）选型与复刻指引。触发词：动效库、底部导航UI、夏夏动效、motion library、找个动效、UI动效选型。本地文本版（源 xiaxia-motion/xiaxia-motion-library，MIT）：只做索引与用法，不装不跑上游源码，复刻用自有代码并保留MIT署名。
+description: 夏夏动效库索引：39期372组UI动效（底部导航/下拉刷新/点赞/旋钮/滑块/按钮/开关/加载/进度条等）选型与复刻指引。触发词：动效库、底部导航UI、夏夏动效、motion library、找个动效、UI动效选型。本地文本版（源 xiaxia-motion/xiaxia-motion-library，MIT）：只做索引与用法，不装不跑上游源码，复刻用自有代码并保留MIT署名。
 ---
 
 # 动效库（violent-motion-library）
 
-来源：https://github.com/xiaxia-motion/xiaxia-motion-library （MIT，Copyright 2026 夏夏的AI灵感，commit a1ab694，2026-12-25）
+来源：https://github.com/xiaxia-motion/xiaxia-motion-library （MIT，Copyright 2026 夏夏的AI灵感，commit 103848c，2026-12-28 同步）
 在线展馆：https://xiaxia-motion.github.io/xiaxia-motion-library/
 
 ## 内容
 
-37 期主题、352 组独立动效、255 组真实交互，零后端依赖。完整索引见 `references/catalog-37.md`（每期主题/简介/规模/试玩链接）。
+39 期主题、372 组独立动效、275 组真实交互，零后端依赖。完整索引见 `references/catalog-37.md`（每期主题/简介/规模/试玩链接，文件名沿用首版）；社区与 GitHub 其他动效库索引见 `references/community-catalog.md`，每周巡查更新。
 
-常用期：37 底部导航、36 下拉刷新、35 点赞、34 旋钮、33 滑块、30 加载、29 按钮、27 开关、28 进度条、31 时钟、32 浮光。
+常用期：39 选色、38 计数、37 底部导航、36 下拉刷新、35 点赞、34 旋钮、33 滑块、30 加载、29 按钮、27 开关、28 进度条、31 时钟、32 浮光。
 
 ## 用法
 

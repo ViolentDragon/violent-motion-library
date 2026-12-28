@@ -1,6 +1,6 @@
-# 37 期动效索引
+# 动效索引（39 期）
 
-来源：xiaxia-motion/xiaxia-motion-library（MIT，Copyright 2026 夏夏的AI灵感），commit a1ab694，2026-12-25。
+来源：xiaxia-motion/xiaxia-motion-library（MIT，Copyright 2026 夏夏的AI灵感），commit 103848c，2026-12-28 同步。
 
 | 期 | 日期 | 主题 | 简介 | 规模 | 试玩 |
 |---|---|---|---|---|---|
@@ -41,3 +41,5 @@
 | 35 | 12-22 | [[**10种点赞UI**](notes/note-35.md)<br><sub>把霓虹爱心点到 520，连按三下翻到一万，按住再松手让一箭穿心</sub>](https://github.com/xiaxia-motion/xiaxia-motion-library/blob/main/) |  | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=35) |
 | 36 | 12-23 | [[**10种下拉刷新UI**](notes/note-36.md)<br><sub>往下拉一把，松手点亮玻璃灯、发射弹弓火箭，或让青蛙跳起来吃金币</sub>](https://github.com/xiaxia-motion/xiaxia-motion-library/blob/main/) |  | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=36) |
 | 37 | 12-25 | [[**10种底部导航UI**](notes/note-37.md)<br><sub>点按抽出彩色书签，横拖一颗墨滴，看它在五个入口之间拉伸、收拢</sub>](https://github.com/xiaxia-motion/xiaxia-motion-library/blob/main/) |  | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=37) |
+| 38 | 12-26 | [**10种计数UI**](https://github.com/xiaxia-motion/xiaxia-motion-library/blob/main/notes/note-38.md)<br><sub>看 09 翻到 10，横拉把手改数，长按减号加速，再把胶囊收成一个加号</sub> |  | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=38) |
+| 39 | 12-27 | [**10种选色UI**](https://github.com/xiaxia-motion/xiaxia-motion-library/blob/main/notes/note-39.md)<br><sub>拨开一把纸扇选色，拖着放大镜从壁纸取色，再用三条 RGB 滑轨调出自己的颜色</sub> |  | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=39) |
