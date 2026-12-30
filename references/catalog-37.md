@@ -1,6 +1,6 @@
-# 动效索引（39 期）
+# 动效索引（40 期）
 
-来源：xiaxia-motion/xiaxia-motion-library（MIT，Copyright 2026 夏夏的AI灵感），commit 103848c，2026-12-28 同步。
+来源：xiaxia-motion/xiaxia-motion-library（MIT，Copyright 2026 夏夏的AI灵感），commit 1ff4232，2026-12-30 同步。
 
 | 期 | 日期 | 主题 | 简介 | 规模 | 试玩 |
 |---|---|---|---|---|---|
@@ -43,3 +43,4 @@
 | 37 | 12-25 | [[**10种底部导航UI**](notes/note-37.md)<br><sub>点按抽出彩色书签，横拖一颗墨滴，看它在五个入口之间拉伸、收拢</sub>](https://github.com/xiaxia-motion/xiaxia-motion-library/blob/main/) |  | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=37) |
 | 38 | 12-26 | [**10种计数UI**](https://github.com/xiaxia-motion/xiaxia-motion-library/blob/main/notes/note-38.md)<br><sub>看 09 翻到 10，横拉把手改数，长按减号加速，再把胶囊收成一个加号</sub> |  | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=38) |
 | 39 | 12-27 | [**10种选色UI**](https://github.com/xiaxia-motion/xiaxia-motion-library/blob/main/notes/note-39.md)<br><sub>拨开一把纸扇选色，拖着放大镜从壁纸取色，再用三条 RGB 滑轨调出自己的颜色</sub> |  | 10 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=39) |
+| 40 | 12-28 | [**北欧极简UI**](https://github.com/xiaxia-motion/xiaxia-motion-library/blob/main/notes/note-40.md)<br><sub>拨动开关，拖动色温盘，点亮五片叶子。72 个组件都能切换雾白和夜杉两套配色</sub> |  | 72 组 · 全交互 | [试玩](https://xiaxia-motion.github.io/xiaxia-motion-library/#note=40) |

@@ -1,6 +1,6 @@
 # 社区与 GitHub 动效库索引
 
-每周巡查更新（2026-12-28 首轮）。只做索引与选型指引，不复制上游源码；使用前核对各仓库许可证，标注 MIT 的以仓库声明为准，未标注的先查 LICENSE 再用。
+每周巡查更新（2026-12-28 首轮，2026-12-30 增补）。只做索引与选型指引，不复制上游源码；使用前核对各仓库许可证，标注 MIT 的以仓库声明为准，未标注的先查 LICENSE 再用。
 
 ## Web / CSS 动效
 
@@ -28,6 +28,17 @@
 | animated-tab-bar | iOS 底部导航图标动画 | ~11k stars | https://github.com/Ramotion/animated-tab-bar |
 | folding-cell | 展开式内容卡片动画 | ~10k stars | https://github.com/Ramotion/folding-cell |
 | expanding-collection | 卡片展开/收起动画 | ~5.5k stars | https://github.com/Ramotion/expanding-collection |
+
+
+## 2026-12-30 巡查增补
+
+| 库 | 内容 | 规模参考 | 许可证（2026-12-30 核实） | 入口 |
+|---|---|---|---|---|
+| motion-primitives | Motion + Tailwind 的动画组件集，易集成 | ~7.4k stars | README 声明 MIT，但仓库根未找到 LICENSE 文件，使用前复核 | https://github.com/ibelick/motion-primitives |
+| canvas-ui | 真实 HTML 之上叠 WebGL 效果的创意组件，React/Vue/Svelte/原生 | ~6.2k stars | MIT + Commons Clause（有限制条款，使用/商用前看 LICENSE.md） | https://github.com/DavidHDev/canvas-ui |
+| kokonutui | 200+ UI 与 AI 组件，面向 AI 编程工具集成 | ~2.6k stars | MIT | https://github.com/kokonut-labs/kokonutui |
+| uiarc | 自带 motion 的 React 组件与区块，可用 shadcn CLI 安装或复制代码 | ~1.7k stars | MIT | https://github.com/kuratlielia/uiarc |
+| uselayouts | Framer Motion + Tailwind 的动画 React 组件与微交互 | ~0.7k stars | MIT | https://github.com/iurvish/uselayouts |
 
 ## 巡查规则
 
